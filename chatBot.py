@@ -25,8 +25,14 @@ def chat(messages, system=None, temperature=0.5):
     if (system):
         params["system"] = system
 
-    msg = client.messages.create(**params)
-    return msg.content[0].text
+    # Here we make a request but with stream we can extract each word of the response as it generaates
+    with client.messages.stream(**params) as stream:
+        for text in stream.text_stream:
+            print(text, end = "")
+
+    #As we still need the complete message to add to the chat's history
+    return stream.get_final_message().content[0].text
+
 
 client = Anthropic()
 model = "claude-sonnet-4-0"
@@ -46,7 +52,6 @@ while(True):
 
     add_user_message(messages,text)
     response = chat(messages,sys_prompt,temperature)
-    print(response)
     add_assistant_message(messages,response)
 
 print("---- END OF CHAT ----")
