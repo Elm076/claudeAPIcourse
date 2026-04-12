@@ -1,0 +1,32 @@
+[
+  {
+    "task": "Write a Python function that parses an AWS S3 bucket name from an S3 URI (e.g., 's3://my-bucket/key/path' should return 'my-bucket')"
+  },
+  {
+    "task": "Create a JSON object representing an AWS IAM policy that allows reading and listing objects in a specific S3 bucket"
+  },
+  {
+    "task": "Write a regular expression that validates an AWS Access Key ID format (starts with AKIA and is 20 characters long)"
+  },
+  {
+    "task": "Write a Python function that extracts the region and service name from an AWS ARN string (e.g., 'arn:aws:s3:us-east-1:123456789012:bucket/my-bucket')"
+  },
+  {
+    "task": "Create a JSON object representing an AWS Lambda function event from an S3 bucket notification"
+  },
+  {
+    "task": "Write a regular expression that matches AWS EC2 instance IDs (format: i-followed by 17 hexadecimal characters)"
+  },
+  {
+    "task": "Write a Python function that converts an AWS CloudWatch log timestamp (Unix milliseconds) to a human-readable ISO 8601 format string"
+  },
+  {
+    "task": "Create a JSON object representing an AWS CloudFormation template snippet for creating an S3 bucket with versioning enabled"
+  },
+  {
+    "task": "Write a regular expression that extracts all AWS resource ARNs from a given text string"
+  },
+  {
+    "task": "Write a Python function that takes an AWS DynamoDB item dictionary and converts all empty string values to None (null)"
+  }
+]
